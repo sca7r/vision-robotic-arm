@@ -613,10 +613,9 @@ Stated plainly, because a README that only lists successes is not much use.
    re-measuring perception accuracy in the current scene.
 3. **A bringup package**, one top level launch composing simulation, perception, planning
    and tasks.
-4. **Continuous integration**, building all packages and running `colcon test` on push.
-5. **Increasing scene complexity**, one variable at a time: objects closer together, then
+4. **Increasing scene complexity**, one variable at a time: objects closer together, then
    varied sizes, then orientations that require solving for the grasp angle.
-6. **Real hardware.** A `ros2_control` hardware interface for the arm's serial stepper
+5. **Real hardware.** A `ros2_control` hardware interface for the arm's serial stepper
    controller and the gripper, an RGB-D camera driver, and hand eye calibration. The
    planning and task layers above run unchanged.
 
