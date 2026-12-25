@@ -5,7 +5,10 @@ Gazebo Harmonic. You give it a short command such as `red left`, and the arm loo
 bench, finds the red cube, picks it up, puts it down where you asked, and returns to its
 starting pose.
 
-![Arm and gripper model in RViz](docs/images/visionarm.png)
+<p align="center">
+  <img src="docs/images/vision_arm.webp" alt="The black and white six-joint arm with its two-jaw gripper" width="39%">
+  <img src="docs/images/vision_arm_reach.webp" alt="The arm from the side, reaching down" width="59%">
+</p>
 
 The arm is a 3D printed stepper driven design with a parallel two jaw gripper and a wrist
 mounted RGB-D camera. It had no ROS support of any kind, so this repository builds the
